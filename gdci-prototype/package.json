@@ -1,0 +1,26 @@
+{
+  "name": "gdci-federated-identity-prototype",
+  "version": "1.0.0",
+  "description": "Global Digital Commons Initiative - Federated Digital Identity System Prototype",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "demo": "node src/demo.js",
+    "test": "node --test src/tests/"
+  },
+  "keywords": [
+    "digital-identity",
+    "self-sovereign-identity",
+    "did",
+    "verifiable-credentials",
+    "privacy",
+    "decentralized"
+  ],
+  "author": "GDCI Community",
+  "license": "MIT",
+  "dependencies": {
+    "elliptic": "^6.5.4",
+    "uuid": "^9.0.0"
+  }
+}
